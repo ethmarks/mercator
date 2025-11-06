@@ -4,7 +4,7 @@ A collection of interactive web apps exploring the Mercator map.
 
 These demos were used in my post about the 1569 Mercator World Map.
 
-[**Read the post →**](https://ethmarks.github.io/posts/mercator)
+[**Read the post →**](https://ethmarks.github.io/mercator)
 
 ## Projects
 
